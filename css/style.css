@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+ul, ol{
+    list-style-type: none;
+}
+h1,h2,h3,h4,h5,h6{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+a,a:hover{
+    text-decoration: none;
+}
+
+
+
+
+/* headerpart start */
+/* headrpart end */
+/* headerpart start */
+/* headrpart end */
+/* headerpart start */
+/* headrpart end */
+/* headerpart start */
+/* headrpart end */
+/* headerpart start */
+/* headrpart end */
+/* headerpart start */
+/* headrpart end */
